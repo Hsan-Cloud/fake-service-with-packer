@@ -2,18 +2,6 @@
 
 Builds three Ubuntu 24.04 AMIs on AWS with [Packer](https://developer.hashicorp.com/packer). Each AMI runs [`nicholasjackson/fake-service`](https://github.com/nicholasjackson/fake-service) as a **systemd service** that starts on boot.
 
-| Service | Port | Upstream |
-|---|---|---|
-| `customer-profile` | 9091 | Internal ALB → account (port 9092) |
-| `account` | 9092 | none |
-| `statement` | 9093 | none |
-
-```
-client → customer-profile (:9091) → internal ALB → account (:9092)
-
-statement (:9093)   ← standalone
-```
-
 ## Project structure
 
 ```
