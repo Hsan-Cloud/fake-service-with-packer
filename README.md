@@ -1,4 +1,4 @@
-# HelloCloudBank Fake Services: Packer AMI Builder
+# Fake Services: Packer AMI Builder
 
 Builds three Ubuntu 24.04 AMIs on AWS with [Packer](https://developer.hashicorp.com/packer). Each AMI runs [`nicholasjackson/fake-service`](https://github.com/nicholasjackson/fake-service) as a **systemd service** that starts on boot.
 
